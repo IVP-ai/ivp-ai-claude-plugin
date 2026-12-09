@@ -1,7 +1,7 @@
 {
   "name": "ivp-ai-data-explorer",
   "displayName": "IVP.ai Data Explorer",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Explore your IVP.ai datasets, dashboards and Deskless AI agent runs from Claude. Read-only: answers are calculated on your own data, and Claude only sees what your IVP.ai account can already see.",
   "author": {
     "name": "IVP.ai",
