@@ -1,5 +1,5 @@
 {
-  "name": "ivp-ai",
+  "name": "ivp-ai-plugins",
   "owner": {
     "name": "IVP.ai",
     "url": "https://ivp.ai"
@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "ivp-ai",
+      "name": "ivp-ai-data-explorer",
       "source": "./ivp",
       "description": "Explore your IVP.ai datasets, dashboards and Deskless AI agent runs from Claude.",
       "category": "data"

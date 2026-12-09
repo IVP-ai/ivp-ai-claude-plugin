@@ -1,6 +1,6 @@
 {
-  "name": "ivp-ai",
-  "displayName": "IVP.ai",
+  "name": "ivp-ai-data-explorer",
+  "displayName": "IVP.ai Data Explorer",
   "version": "0.1.2",
   "description": "Explore your IVP.ai datasets, dashboards and Deskless AI agent runs from Claude. Read-only: answers are calculated on your own data, and Claude only sees what your IVP.ai account can already see.",
   "author": {
@@ -8,7 +8,7 @@
     "url": "https://ivp.ai"
   },
   "homepage": "https://ivp.ai",
-  "repository": "https://github.com/IVP-ai/claude-plugin",
+  "repository": "https://github.com/IVP-ai/ivp-ai-claude-plugin",
   "privacyPolicyUrl": "https://ivp.ai/privacy",
   "license": "SEE LICENSE IN LICENSE",
   "keywords": [

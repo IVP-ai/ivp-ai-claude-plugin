@@ -31,8 +31,8 @@ IVP.ai is a business data and analytics platform. This plugin connects Claude (c
 In Claude Code:
 
 ```
-/plugin marketplace add IVP-ai/claude-plugin
-/plugin install ivp-ai@ivp-ai
+/plugin marketplace add IVP-ai/ivp-ai-claude-plugin
+/plugin install ivp-ai-data-explorer@ivp-ai-plugins
 ```
 
 Then run `/mcp`, choose `ivp` and sign in.
