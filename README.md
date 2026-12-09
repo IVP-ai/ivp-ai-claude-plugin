@@ -32,7 +32,7 @@ In Claude Code:
 
 ```
 /plugin marketplace add IVP-ai/ivp-ai-claude-plugin
-/plugin install ivp-ai-data-explorer@ivp-ai-plugins
+/plugin install ivp-ai-data-explorer@ivp-ai-data-explorer
 ```
 
 Then run `/mcp`, choose `ivp` and sign in.
