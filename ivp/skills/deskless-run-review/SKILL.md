@@ -1,6 +1,6 @@
 ---
 name: deskless-run-review
-description: "Review and manage the user's IVP.ai Deskless AI agents: what they have produced, recent runs, failures, what their outputs say, re-running a task and starting missions. Use when the user asks about Deskless agents, tasks, virtual employees, their outputs, runs or findings, or wants one run."
+description: "Review and manage the user's IVP.ai Deskless AI agents: what they have produced, recent runs, failures, what their outputs say, re-running a task, starting missions, creating or changing task schedules and marking outputs as read. Use when the user asks about Deskless agents, tasks, virtual employees, their outputs, runs or findings, or wants one run."
 ---
 
 Use when the user asks about their Deskless agents or virtual employees ("how did my agents do this week?", "why did the lead-scoring task fail?", "what did the competitor monitor find?", "run the pipeline review again"). These tools only exist when Deskless is enabled for the user's organisation; if they're missing, say Deskless isn't enabled.
