@@ -1,17 +1,17 @@
 {
   "name": "ivp-ai-data-explorer",
   "owner": {
-    "name": "IVP.ai",
+    "name": "IVP ai",
     "url": "https://ivp.ai"
   },
   "metadata": {
-    "description": "IVP.ai plugins for Claude"
+    "description": "IVP ai plugins for Claude"
   },
   "plugins": [
     {
       "name": "ivp-ai-data-explorer",
       "source": "./ivp",
-      "description": "Ask questions of your IVP.ai data, see charts and dashboards and find out what changed. With your permission it can also run Deskless tasks, start missions, change task schedules, add and update form entries, act on Signals and mark outputs as read. It never deletes anything.",
+      "description": "Ask questions of your IVP ai data, see charts and dashboards and find out what changed. With your permission it can also run Deskless tasks, start missions, change task schedules, add and update form entries, act on Signals and mark outputs as read. It never deletes anything.",
       "category": "data"
     }
   ]

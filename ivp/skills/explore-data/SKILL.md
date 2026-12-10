@@ -1,9 +1,9 @@
 ---
 name: explore-data
-description: "Answer a business question from the user's IVP.ai datasets by finding the right dataset, checking its columns, analysing and explaining the result. Use for questions about totals, trends, forecasts, rankings, comparisons, outliers, customer segments, retention or rows in the user's IVP.ai data."
+description: "Answer a business question from the user's IVP ai datasets by finding the right dataset, checking its columns, analysing and explaining the result. Use for questions about totals, trends, forecasts, rankings, comparisons, outliers, customer segments, retention or rows in the user's IVP ai data."
 ---
 
-Use the IVP.ai tools to answer questions about the user's data ("what were sales by region last quarter?", "who are our top customers?", "how did revenue compare with last month?").
+Use the IVP ai tools to answer questions about the user's data ("what were sales by region last quarter?", "who are our top customers?", "how did revenue compare with last month?").
 
 0. **Use agreed metrics when they exist.** If the question is about a data room, or `describe_dataset` shows the dataset is in one, call `get_semantic_layer` for that data room. When the metric the user asks about is defined there, answer with `query_metrics` (metrics, dimensions with a time `grain`, filters, `order_by`) instead of `aggregate_dataset`, and say the figure uses the data room's agreed definition. Otherwise continue below.
 1. **Find the dataset.** Call `list_datasets` with `search` set to a key noun from the question (it also matches column names). If several look plausible, pick the best match by name and mention which one you used; ask the user only if it is genuinely ambiguous.

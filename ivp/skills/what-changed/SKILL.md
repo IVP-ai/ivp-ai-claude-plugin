@@ -1,6 +1,6 @@
 ---
 name: what-changed
-description: "Find out what changed in the user's IVP.ai numbers and why: unusual movements flagged by Signals, period-on-period changes and the segments behind them. With the user's permission it can also confirm, dismiss or mute what Signals watches and start a mission to look into a change. Use when the user asks what changed, why a number moved, whether anything unusual happened or what to look at."
+description: "Find out what changed in the user's IVP ai numbers and why: unusual movements flagged by Signals, period-on-period changes and the segments behind them. With the user's permission it can also confirm, dismiss or mute what Signals watches and start a mission to look into a change. Use when the user asks what changed, why a number moved, whether anything unusual happened or what to look at."
 ---
 
 Use when the user asks "what changed?", "why did revenue drop?", "anything unusual this week?".

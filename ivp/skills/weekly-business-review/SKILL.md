@@ -1,6 +1,6 @@
 ---
 name: weekly-business-review
-description: "Write a weekly or monthly business review from the user's IVP.ai data rooms: headline numbers against the previous period, what Signals flagged, what drove the changes and what needs attention. Use when the user asks for a weekly review, a business update, a team summary or 'how are we doing'."
+description: "Write a weekly or monthly business review from the user's IVP ai data rooms: headline numbers against the previous period, what Signals flagged, what drove the changes and what needs attention. Use when the user asks for a weekly review, a business update, a team summary or 'how are we doing'."
 ---
 
 Use when the user wants a review of how a team or the business is doing ("give me the weekly review for Sales", "how did we do this month?").
