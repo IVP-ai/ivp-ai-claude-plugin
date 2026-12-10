@@ -5,8 +5,9 @@ description: "Brief the user on an IVP.ai dashboard: what it tracks and what its
 
 Use when the user asks about a dashboard ("summarise the Sales dashboard", "what's on our KPI board?").
 
-1. Call `list_dashboards` (with `search`) to find the dashboard, then `get_dashboard` for its tiles.
-2. Group tiles by section. For each important tile, reproduce its headline figure with `aggregate_dataset` on the tile's `dataset_id`, using the tile's columns as a guide (a date column → monthly trend; a numeric column → sum; a category column → top values). Keep it to the 3–6 most important tiles unless the user wants everything.
-3. Write a short briefing: one line on what the dashboard is for, then the key numbers and notable movements (latest period vs previous). Be explicit when a figure is your reconstruction from the tile's dataset rather than the exact tile configuration (filters on a tile may not be visible).
+1. Call `list_dashboards` (with `search`) to find the dashboard, then `get_dashboard`. It returns each tile's current values, calculated the same way the dashboard calculates them.
+2. Pick the 3 to 6 most important tiles (headline KPIs first, then trends) unless the user wants everything. For trend tiles, compare the latest point with the one before.
+3. Write a short briefing: one line on what the dashboard is for, then the key numbers and notable movements. Quote figures exactly as returned.
+4. Tiles marked `unsupported` or with a note (for example maps and pivots) are only shown in IVP.ai: mention them and give the dashboard's link. If the user asks why a number moved, use `explain_change` on the tile's `dataset_id`.
 
-If a tile has no `dataset_id`, the user can't access its dataset, so mention that it was skipped.
+If the dashboard tools are missing, the user's IVP.ai plan doesn't include dashboards: say so rather than rebuilding the numbers another way.

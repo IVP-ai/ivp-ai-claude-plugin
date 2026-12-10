@@ -4,25 +4,31 @@ IVP.ai is a business data and analytics platform. This plugin connects Claude (c
 
 ## What you can do
 
-- Find datasets across your workspaces and see their columns
-- Ask for totals, trends and rankings ("revenue by month", "top 10 customers by orders")
+- Get an overview of a data room: its numbers, dashboards, Signals, documents and tasks
+- Ask for totals, trends and rankings ("revenue by month", "top 10 customers by orders") and see them as charts
+- Compare periods ("this month against last month") and find out what drove a change
 - Use the agreed metric definitions in your data rooms, so numbers match what your team already reports
-- Preview rows with filters
-- Browse dashboards and get the numbers behind any tile
-- Review Deskless AI agents: latest run status, run summaries and answers searched from their outputs
-- Search across agent outputs, documents and past missions, with citations back to the source
+- See a dashboard's current values, calculated the same way IVP.ai calculates them
+- See what Signals has flagged, and confirm, dismiss or mute what it watches
+- Check whether your data is up to date and where it comes from
+- Search data room documents, agent outputs and past missions, with citations back to the source
+- Run named analyses on a dataset: profile it, trends, forecasts with a likely range, outliers, biggest movers, 80/20 concentration, customer segments and retention by cohort
+- See what your Deskless tasks have produced since you last looked
+- Review Deskless AI agents, run a task again, start a mission or change when a task runs
+- Add and update entries in your IVP.ai forms from a conversation, meeting notes or a list
 - In Claude Code, download a dataset as a CSV file to analyse in code
 
 ## What it includes
 
-- **MCP connector** to `https://api.ivp.ai/mcp`, IVP.ai's own server. You sign in with your IVP.ai account and approve access on IVP.ai's consent page.
-- **Skills:** `explore-data`, `dashboard-briefing` and `deskless-run-review`, which guide Claude through answering data questions, briefing on dashboards and reviewing agent runs.
+- **MCP connector** to `https://api.ivp.ai/mcp`, IVP.ai's own server. You sign in with your IVP.ai account and approve access on IVP.ai's consent page. Results such as charts, dashboards and run status are shown in an interactive view where Claude supports it.
+- **Skills:** `explore-data`, `dashboard-briefing`, `deskless-run-review`, `weekly-business-review`, `what-changed`, `data-health-check` and `log-to-form`, which guide Claude through answering data questions, briefing on dashboards, reviewing and running agents, writing business reviews, explaining changes, checking data health and logging entries.
 
 ## Access and data
 
-- Read-only: it cannot change data, edit dashboards or run agents.
-- Claude only sees the workspaces, datasets, dashboards and agents your IVP.ai account can already see.
-- Data is sent from IVP.ai to Claude only in answer to your requests: query results (up to 500 aggregated rows or 50 raw rows per request), dashboard details, agent run summaries and document passages. Dataset downloads are short-lived links that expire after 15 minutes.
+- On the consent page you choose whether Claude may make changes for you. Without that, it is read-only.
+- Claude only reaches the workspaces, data rooms, datasets, dashboards and agents your IVP.ai account can already reach, and can only do what your role and plan allow in IVP.ai. View-only users can add form entries and mute signals for themselves, as in IVP.ai, but can't run tasks or change anything else.
+- Changes it can make: run Deskless tasks, start missions, change task schedules, add and update form entries, and confirm, dismiss, mute or rescan Signals. It never deletes anything. Runs and missions use your organisation's AI credits.
+- Data is sent from IVP.ai to Claude only in answer to your requests: query results (up to 500 aggregated rows or 50 raw rows per request), dashboard values, Signals, agent run summaries and document passages. Dataset downloads are short-lived links that expire after 15 minutes.
 - Your IVP.ai plan must include the ChatGPT and Claude connection.
 - You can disconnect at any time from Claude's connector settings.
 

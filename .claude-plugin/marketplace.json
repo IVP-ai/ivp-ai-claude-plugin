@@ -11,7 +11,7 @@
     {
       "name": "ivp-ai-data-explorer",
       "source": "./ivp",
-      "description": "Explore your IVP.ai datasets, dashboards and Deskless AI agent runs from Claude.",
+      "description": "Ask questions of your IVP.ai data, see charts and dashboards, find out what changed, and run Deskless tasks from Claude.",
       "category": "data"
     }
   ]
