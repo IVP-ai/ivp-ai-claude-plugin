@@ -11,7 +11,7 @@
     {
       "name": "ivp-ai-data-explorer",
       "source": "./ivp",
-      "description": "Ask questions of your IVP.ai data, see charts and dashboards, find out what changed, and run Deskless tasks from Claude.",
+      "description": "Ask questions of your IVP.ai data, see charts and dashboards and find out what changed. With your permission it can also run Deskless tasks, start missions, change task schedules, add and update form entries, act on Signals and mark outputs as read. It never deletes anything.",
       "category": "data"
     }
   ]

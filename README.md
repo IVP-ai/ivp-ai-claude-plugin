@@ -1,6 +1,6 @@
 # IVP.ai for Claude
 
-IVP.ai is a business data and analytics platform. This plugin connects Claude (claude.ai, Claude Desktop, Cowork and Claude Code) to your IVP.ai account, so you can ask questions about your company's data and get answers calculated on that data.
+IVP.ai is a business data and analytics platform. This plugin connects Claude (claude.ai, Claude Desktop, Cowork and Claude Code) to your IVP.ai account, so you can ask questions about your company's data and get answers calculated on that data. It reads your data and, if you allow it on the consent page, can also make changes for you (listed under Access and data). It never deletes anything.
 
 ## What you can do
 
@@ -13,7 +13,7 @@ IVP.ai is a business data and analytics platform. This plugin connects Claude (c
 - Check whether your data is up to date and where it comes from
 - Search data room documents, agent outputs and past missions, with citations back to the source
 - Run named analyses on a dataset: profile it, trends, forecasts with a likely range, outliers, biggest movers, 80/20 concentration, customer segments and retention by cohort
-- See what your Deskless tasks have produced since you last looked
+- See what your Deskless tasks have produced since you last looked, and mark them as read
 - Review Deskless AI agents, run a task again, start a mission or change when a task runs
 - Add and update entries in your IVP.ai forms from a conversation, meeting notes or a list
 - In Claude Code, download a dataset as a CSV file to analyse in code
@@ -25,9 +25,9 @@ IVP.ai is a business data and analytics platform. This plugin connects Claude (c
 
 ## Access and data
 
-- On the consent page you choose whether Claude may make changes for you. Without that, it is read-only.
-- Claude only reaches the workspaces, data rooms, datasets, dashboards and agents your IVP.ai account can already reach, and can only do what your role and plan allow in IVP.ai. View-only users can add form entries and mute signals for themselves, as in IVP.ai, but can't run tasks or change anything else.
-- Changes it can make: run Deskless tasks, start missions, change task schedules, add and update form entries, and confirm, dismiss, mute or rescan Signals. It never deletes anything. Runs and missions use your organisation's AI credits.
+- On the consent page you choose whether Claude may make changes for you. Without that, it can only read, plus create short-lived dataset download links in Claude Code.
+- Claude only reaches the workspaces, data rooms, datasets, dashboards and agents your IVP.ai account can already reach, and can only do what your role and plan allow in IVP.ai. View-only users can add form entries, mute signals for themselves and mark outputs as read, as in IVP.ai, but can't run tasks or change anything else.
+- Changes it can make: run Deskless tasks, start missions, change task schedules, add and update form entries, confirm, dismiss, mute or rescan Signals, and mark Deskless outputs as read. It never deletes anything. Runs and missions use your organisation's AI credits.
 - Data is sent from IVP.ai to Claude only in answer to your requests: query results (up to 500 aggregated rows or 50 raw rows per request), dashboard values, Signals, agent run summaries and document passages. Dataset downloads are short-lived links that expire after 15 minutes.
 - Your IVP.ai plan must include the ChatGPT and Claude connection.
 - You can disconnect at any time from Claude's connector settings.

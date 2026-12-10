@@ -1,8 +1,8 @@
 {
   "name": "ivp-ai-data-explorer",
   "displayName": "IVP.ai Data Explorer",
-  "version": "0.2.0",
-  "description": "Ask questions of your IVP.ai data from Claude, see the answers as charts and dashboards, find out what changed and why, and, with your permission, run Deskless tasks and log form entries. Claude only reaches what your IVP.ai account can already reach, and never deletes anything.",
+  "version": "0.2.1",
+  "description": "Ask questions of your IVP.ai data from Claude, see the answers as charts and dashboards, and find out what changed and why. It can also make changes when you allow it: run Deskless tasks, start missions, change when tasks run, add and update form entries, confirm, dismiss, mute or rescan Signals, and mark task outputs as read. It only reaches what your IVP.ai account can already reach, and never deletes anything.",
   "author": {
     "name": "IVP.ai",
     "url": "https://ivp.ai"
